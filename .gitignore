@@ -81,3 +81,6 @@ postern-sas.tex
 postern-srs.tex
 docs/srs/figures/
 docs/nfr/evidence/templates/
+
+.agents/
+brag-output/
